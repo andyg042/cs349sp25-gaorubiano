@@ -25,6 +25,7 @@ Number of hours spent:
 __________________
 
 Overview
+
 This project explores the application of deep learning techniques, particularly convolutional neural networks (CNNs), to support the diagnosis of Acute Lymphoblastic Leukemia (ALL) through the automated analysis of peripheral blood smear (PBS) images. Due to the limitations and potential errors associated with traditional manual examination—such as diagnostic delays and subjective variability—this study aims to develop a more accurate, consistent, and scalable diagnostic tool. Leveraging both transfer learning models like ResNet50 and custom-built CNN architectures, the system is designed to classify blood cells and identify malignant patterns indicative of leukemia. By automating the diagnostic process, the proposed approach enhances the speed and reliability of ALL detection, thereby aiding early intervention and treatment. The integration of image processing with machine learning provides a robust framework that can be deployed in clinical and laboratory settings, especially in areas with limited access to specialized hematopathologists.
 __________________
 Folder structure? 
