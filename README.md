@@ -36,5 +36,6 @@ The Final code folder is where we have our final results. It includes all png im
 The Proposal folder is where we had our inital proposal of this project. It included the presentation slide and the paper proposal that we written.
 
 How to run the project?
-This project is made using Jupyter Notebook, so to run this project make sure to run individual Jupyter Notebook Cells in sequential order. Additionally, make sure to run this project using a machine using some sort of GPU because if not this will take a whole day for this run. 
+This project is made using Jupyter Notebook, so to run this project make sure to run individual Jupyter Notebook Cells in sequential order from top to bottom. Additionally, make sure to run this project using a machine using some sort of GPU because if not this will take a whole day for this run. 
+
 What to expect as an output?
